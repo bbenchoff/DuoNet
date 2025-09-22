@@ -6,7 +6,7 @@
 <setting alwaysvectorfont="yes"/>
 <setting verticaltext="up"/>
 </settings>
-<grid distance="0.1" unitdist="inch" unit="inch" style="lines" multiple="1" display="yes" altdistance="0.01" altunitdist="inch" altunit="inch"/>
+<grid distance="0.1" unitdist="inch" unit="inch" style="lines" multiple="1" display="no" altdistance="0.01" altunitdist="inch" altunit="inch"/>
 <layers>
 <layer number="1" name="Top" color="4" fill="1" visible="yes" active="yes"/>
 <layer number="2" name="Route2" color="16" fill="1" visible="no" active="yes"/>
@@ -416,9 +416,135 @@ CONNECTOR</text>
 <devicesets>
 <deviceset name="DUOSLOTADAPTER">
 <gates>
+<gate name="G$1" symbol="DUOMINIDOCK" x="0" y="0"/>
 </gates>
 <devices>
 <device name="" package="JX20-152-D1LT">
+<connects>
+<connect gate="G$1" pin="+5V_SOUND" pad="70"/>
+<connect gate="G$1" pin="+5_EXT_SENSE" pad="122"/>
+<connect gate="G$1" pin="+5_MAIN_OUT" pad="12 29 42 55 60 64"/>
+<connect gate="G$1" pin="+5_MODEM" pad="68"/>
+<connect gate="G$1" pin="+8V_SOUND" pad="67"/>
+<connect gate="G$1" pin="/ADB_PWR_ON" pad="84"/>
+<connect gate="G$1" pin="/AS" pad="11"/>
+<connect gate="G$1" pin="/BERR" pad="14"/>
+<connect gate="G$1" pin="/BG" pad="90"/>
+<connect gate="G$1" pin="/BGACK" pad="15"/>
+<connect gate="G$1" pin="/BR" pad="89"/>
+<connect gate="G$1" pin="/CBACK" pad="85"/>
+<connect gate="G$1" pin="/CBREQ" pad="86"/>
+<connect gate="G$1" pin="/CIOUT" pad="8"/>
+<connect gate="G$1" pin="/CPU_RESET" pad="96"/>
+<connect gate="G$1" pin="/DS" pad="10"/>
+<connect gate="G$1" pin="/DSACK0" pad="88"/>
+<connect gate="G$1" pin="/DSACK1" pad="87"/>
+<connect gate="G$1" pin="/HALT" pad="13"/>
+<connect gate="G$1" pin="/IO_RESET" pad="140"/>
+<connect gate="G$1" pin="/IPL0" pad="16"/>
+<connect gate="G$1" pin="/IPL1" pad="17"/>
+<connect gate="G$1" pin="/IPL2" pad="18"/>
+<connect gate="G$1" pin="/ON/OFF_OUT" pad="7"/>
+<connect gate="G$1" pin="/PFW" pad="139"/>
+<connect gate="G$1" pin="/PLUGIN" pad="3"/>
+<connect gate="G$1" pin="/RB_DVR_A" pad="147"/>
+<connect gate="G$1" pin="/RB_DVR_B" pad="146"/>
+<connect gate="G$1" pin="/RING_DET" pad="145"/>
+<connect gate="G$1" pin="/RMC" pad="94"/>
+<connect gate="G$1" pin="/SCCIRQ" pad="62"/>
+<connect gate="G$1" pin="/SLEEP" pad="91"/>
+<connect gate="G$1" pin="/SLOT_E_IRQ" pad="138"/>
+<connect gate="G$1" pin="/SLOT_IN" pad="114"/>
+<connect gate="G$1" pin="/SPKR_SEL" pad="150"/>
+<connect gate="G$1" pin="/STERM" pad="9"/>
+<connect gate="G$1" pin="/SWIM_CS" pad="137"/>
+<connect gate="G$1" pin="A0" pad="21"/>
+<connect gate="G$1" pin="A1" pad="97"/>
+<connect gate="G$1" pin="A10" pad="26"/>
+<connect gate="G$1" pin="A11" pad="102"/>
+<connect gate="G$1" pin="A12" pad="27"/>
+<connect gate="G$1" pin="A13" pad="103"/>
+<connect gate="G$1" pin="A14" pad="28"/>
+<connect gate="G$1" pin="A15" pad="104"/>
+<connect gate="G$1" pin="A16" pad="105"/>
+<connect gate="G$1" pin="A17" pad="106"/>
+<connect gate="G$1" pin="A18" pad="31"/>
+<connect gate="G$1" pin="A19" pad="107"/>
+<connect gate="G$1" pin="A2" pad="22"/>
+<connect gate="G$1" pin="A20" pad="32"/>
+<connect gate="G$1" pin="A21" pad="108"/>
+<connect gate="G$1" pin="A22" pad="33"/>
+<connect gate="G$1" pin="A23" pad="109"/>
+<connect gate="G$1" pin="A24" pad="34"/>
+<connect gate="G$1" pin="A25" pad="110"/>
+<connect gate="G$1" pin="A26" pad="35"/>
+<connect gate="G$1" pin="A27" pad="111"/>
+<connect gate="G$1" pin="A28" pad="36"/>
+<connect gate="G$1" pin="A29" pad="112"/>
+<connect gate="G$1" pin="A3" pad="98"/>
+<connect gate="G$1" pin="A30" pad="37"/>
+<connect gate="G$1" pin="A31" pad="113"/>
+<connect gate="G$1" pin="A4" pad="23"/>
+<connect gate="G$1" pin="A5" pad="99"/>
+<connect gate="G$1" pin="A6" pad="24"/>
+<connect gate="G$1" pin="A7" pad="100"/>
+<connect gate="G$1" pin="A8" pad="25"/>
+<connect gate="G$1" pin="A9" pad="101"/>
+<connect gate="G$1" pin="ADB_DATA" pad="83"/>
+<connect gate="G$1" pin="CPUCLK" pad="95"/>
+<connect gate="G$1" pin="D0" pad="43"/>
+<connect gate="G$1" pin="D1" pad="44"/>
+<connect gate="G$1" pin="D10" pad="120"/>
+<connect gate="G$1" pin="D11" pad="121"/>
+<connect gate="G$1" pin="D12" pad="123"/>
+<connect gate="G$1" pin="D13" pad="124"/>
+<connect gate="G$1" pin="D14" pad="125"/>
+<connect gate="G$1" pin="D15" pad="126"/>
+<connect gate="G$1" pin="D16" pad="127"/>
+<connect gate="G$1" pin="D17" pad="52"/>
+<connect gate="G$1" pin="D18" pad="53"/>
+<connect gate="G$1" pin="D19" pad="54"/>
+<connect gate="G$1" pin="D2" pad="45"/>
+<connect gate="G$1" pin="D20" pad="56"/>
+<connect gate="G$1" pin="D21" pad="57"/>
+<connect gate="G$1" pin="D22" pad="58"/>
+<connect gate="G$1" pin="D23" pad="59"/>
+<connect gate="G$1" pin="D24" pad="128"/>
+<connect gate="G$1" pin="D25" pad="129"/>
+<connect gate="G$1" pin="D26" pad="130"/>
+<connect gate="G$1" pin="D27" pad="131"/>
+<connect gate="G$1" pin="D28" pad="132"/>
+<connect gate="G$1" pin="D29" pad="133"/>
+<connect gate="G$1" pin="D3" pad="46"/>
+<connect gate="G$1" pin="D30" pad="134"/>
+<connect gate="G$1" pin="D31" pad="135"/>
+<connect gate="G$1" pin="D4" pad="47"/>
+<connect gate="G$1" pin="D5" pad="48"/>
+<connect gate="G$1" pin="D6" pad="49"/>
+<connect gate="G$1" pin="D7" pad="50"/>
+<connect gate="G$1" pin="D8" pad="118"/>
+<connect gate="G$1" pin="D9" pad="119"/>
+<connect gate="G$1" pin="DAA_CNTLF" pad="143"/>
+<connect gate="G$1" pin="DAA_GND" pad="75 76 151 152"/>
+<connect gate="G$1" pin="DAA_ID_IN" pad="144"/>
+<connect gate="G$1" pin="EXT_MIC_FILT_L" pad="74"/>
+<connect gate="G$1" pin="EXT_MIC_FILT_R" pad="73"/>
+<connect gate="G$1" pin="EXT_MIC_SEL" pad="148"/>
+<connect gate="G$1" pin="FC[0]" pad="93"/>
+<connect gate="G$1" pin="FC[1]" pad="92"/>
+<connect gate="G$1" pin="GND" pad="4 19 20 30 38 39 51 61 65 66 80 81 115 141 142"/>
+<connect gate="G$1" pin="IOCLK" pad="40"/>
+<connect gate="G$1" pin="LINET/R" pad="69"/>
+<connect gate="G$1" pin="MI" pad="136"/>
+<connect gate="G$1" pin="PR+24EXT" pad="1 2 77 78 79"/>
+<connect gate="G$1" pin="PR_MAIN_BAT_POS" pad="5 6 82"/>
+<connect gate="G$1" pin="RD" pad="116"/>
+<connect gate="G$1" pin="SERVEE" pad="63"/>
+<connect gate="G$1" pin="SIZ[0]" pad="117"/>
+<connect gate="G$1" pin="SIZ[1]" pad="41"/>
+<connect gate="G$1" pin="SOUND_OUT_L" pad="72"/>
+<connect gate="G$1" pin="SOUND_OUT_R" pad="71"/>
+</connects>
 <technologies>
 <technology name=""/>
 </technologies>

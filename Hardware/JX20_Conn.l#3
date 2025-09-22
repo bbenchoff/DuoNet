@@ -3,10 +3,10 @@
 <eagle version="9.6.2">
 <drawing>
 <settings>
-<setting alwaysvectorfont="no"/>
+<setting alwaysvectorfont="yes"/>
 <setting verticaltext="up"/>
 </settings>
-<grid distance="50" unitdist="mil" unit="mil" style="lines" multiple="1" display="yes" altdistance="5" altunitdist="mil" altunit="mil"/>
+<grid distance="0.1" unitdist="inch" unit="inch" style="lines" multiple="1" display="yes" altdistance="0.01" altunitdist="inch" altunit="inch"/>
 <layers>
 <layer number="1" name="Top" color="4" fill="1" visible="yes" active="yes"/>
 <layer number="2" name="Route2" color="16" fill="1" visible="no" active="yes"/>
@@ -64,7 +64,7 @@
 <layer number="90" name="Modules" color="5" fill="1" visible="yes" active="yes"/>
 <layer number="91" name="Nets" color="2" fill="1" visible="yes" active="yes"/>
 <layer number="92" name="Busses" color="1" fill="1" visible="yes" active="yes"/>
-<layer number="93" name="Pins" color="2" fill="1" visible="no" active="yes"/>
+<layer number="93" name="Pins" color="2" fill="1" visible="yes" active="yes"/>
 <layer number="94" name="Symbols" color="4" fill="1" visible="yes" active="yes"/>
 <layer number="95" name="Names" color="7" fill="1" visible="yes" active="yes"/>
 <layer number="96" name="Values" color="7" fill="1" visible="yes" active="yes"/>
@@ -248,6 +248,170 @@
 </package>
 </packages>
 <symbols>
+<symbol name="DUOMINIDOCK">
+<pin name="PR_MAIN_BAT_POS" x="-5.08" y="53.34" length="middle"/>
+<pin name="+5_MAIN_OUT" x="-5.08" y="48.26" length="middle"/>
+<pin name="PR+24EXT" x="-5.08" y="58.42" length="middle"/>
+<pin name="GND" x="-5.08" y="43.18" length="middle"/>
+<pin name="/PLUGIN" x="-5.08" y="38.1" length="middle"/>
+<pin name="/SLEEP" x="-5.08" y="33.02" length="middle"/>
+<pin name="/SLOT_IN" x="-5.08" y="27.94" length="middle"/>
+<pin name="+5_EXT_SENSE" x="-5.08" y="22.86" length="middle"/>
+<pin name="/ON/OFF_OUT" x="-5.08" y="17.78" length="middle"/>
+<pin name="/PFW" x="-5.08" y="12.7" length="middle"/>
+<pin name="ADB_DATA" x="-5.08" y="2.54" length="middle"/>
+<pin name="/ADB_PWR_ON" x="-5.08" y="-2.54" length="middle"/>
+<pin name="/SCCIRQ" x="-5.08" y="-12.7" length="middle"/>
+<pin name="SERVEE" x="-5.08" y="-17.78" length="middle"/>
+<pin name="+8V_SOUND" x="-5.08" y="-27.94" length="middle"/>
+<pin name="+5V_SOUND" x="-5.08" y="-33.02" length="middle"/>
+<pin name="SOUND_OUT_L" x="-5.08" y="-38.1" length="middle"/>
+<pin name="SOUND_OUT_R" x="-5.08" y="-43.18" length="middle"/>
+<pin name="EXT_MIC_FILT_R" x="-5.08" y="-48.26" length="middle"/>
+<pin name="EXT_MIC_FILT_L" x="-5.08" y="-53.34" length="middle"/>
+<pin name="EXT_MIC_SEL" x="-5.08" y="-58.42" length="middle"/>
+<pin name="/SPKR_SEL" x="-5.08" y="-63.5" length="middle"/>
+<wire x1="0" y1="60.96" x2="30.48" y2="60.96" width="0.254" layer="94"/>
+<wire x1="30.48" y1="60.96" x2="198.12" y2="60.96" width="0.254" layer="94"/>
+<wire x1="0" y1="60.96" x2="0" y2="7.62" width="0.254" layer="94"/>
+<wire x1="0" y1="7.62" x2="0" y2="-7.62" width="0.254" layer="94"/>
+<wire x1="0" y1="-7.62" x2="0" y2="-22.86" width="0.254" layer="94"/>
+<wire x1="0" y1="-22.86" x2="0" y2="-68.58" width="0.254" layer="94"/>
+<wire x1="0" y1="-68.58" x2="0" y2="-114.3" width="0.254" layer="94"/>
+<wire x1="0" y1="7.62" x2="30.48" y2="7.62" width="0.254" layer="94"/>
+<wire x1="30.48" y1="7.62" x2="30.48" y2="43.18" width="0.254" layer="94"/>
+<text x="25.4" y="35.56" size="5.08" layer="94" font="vector" ratio="15" rot="R90" align="center">POWER</text>
+<wire x1="30.48" y1="43.18" x2="30.48" y2="60.96" width="0.254" layer="94"/>
+<wire x1="30.48" y1="7.62" x2="30.48" y2="-7.62" width="0.254" layer="94"/>
+<wire x1="30.48" y1="-7.62" x2="30.48" y2="-22.86" width="0.254" layer="94"/>
+<wire x1="30.48" y1="-22.86" x2="30.48" y2="-68.58" width="0.254" layer="94"/>
+<wire x1="30.48" y1="-68.58" x2="30.48" y2="-96.52" width="0.254" layer="94"/>
+<wire x1="30.48" y1="-96.52" x2="30.48" y2="-114.3" width="0.254" layer="94"/>
+<wire x1="0" y1="-22.86" x2="30.48" y2="-22.86" width="0.254" layer="94"/>
+<wire x1="0" y1="-7.62" x2="30.48" y2="-7.62" width="0.254" layer="94"/>
+<text x="25.4" y="0" size="5.08" layer="94" font="vector" ratio="15" rot="R90" align="center">ADB</text>
+<text x="25.4" y="-15.24" size="5.08" layer="94" font="vector" ratio="15" rot="R90" align="center">SCC</text>
+<text x="25.4" y="-45.72" size="5.08" layer="94" font="vector" ratio="15" rot="R90" align="center">SOUND</text>
+<wire x1="0" y1="-68.58" x2="30.48" y2="-68.58" width="0.254" layer="94"/>
+<pin name="+5_MODEM" x="-5.08" y="-73.66" length="middle"/>
+<pin name="LINET/R" x="-5.08" y="-78.74" length="middle"/>
+<pin name="DAA_GND" x="-5.08" y="-83.82" length="middle"/>
+<pin name="DAA_CNTLF" x="-5.08" y="-88.9" length="middle"/>
+<pin name="DAA_ID_IN" x="-5.08" y="-93.98" length="middle"/>
+<pin name="/RING_DET" x="-5.08" y="-99.06" length="middle"/>
+<pin name="/RB_DVR_A" x="-5.08" y="-104.14" length="middle"/>
+<pin name="/RB_DVR_B" x="-5.08" y="-109.22" length="middle"/>
+<text x="25.4" y="-91.44" size="5.08" layer="94" font="vector" ratio="15" rot="R90" align="center">MODEM</text>
+<wire x1="0" y1="-114.3" x2="198.12" y2="-114.3" width="0.254" layer="94"/>
+<pin name="A0" x="35.56" y="-119.38" length="middle" rot="R90"/>
+<pin name="A1" x="40.64" y="-119.38" length="middle" rot="R90"/>
+<pin name="A2" x="45.72" y="-119.38" length="middle" rot="R90"/>
+<pin name="A3" x="50.8" y="-119.38" length="middle" rot="R90"/>
+<pin name="A4" x="55.88" y="-119.38" length="middle" rot="R90"/>
+<pin name="A5" x="60.96" y="-119.38" length="middle" rot="R90"/>
+<pin name="A6" x="66.04" y="-119.38" length="middle" rot="R90"/>
+<pin name="A7" x="71.12" y="-119.38" length="middle" rot="R90"/>
+<pin name="A8" x="76.2" y="-119.38" length="middle" rot="R90"/>
+<pin name="A9" x="81.28" y="-119.38" length="middle" rot="R90"/>
+<pin name="A10" x="86.36" y="-119.38" length="middle" rot="R90"/>
+<pin name="A11" x="91.44" y="-119.38" length="middle" rot="R90"/>
+<pin name="A12" x="96.52" y="-119.38" length="middle" rot="R90"/>
+<pin name="A13" x="101.6" y="-119.38" length="middle" rot="R90"/>
+<pin name="A14" x="106.68" y="-119.38" length="middle" rot="R90"/>
+<pin name="A15" x="111.76" y="-119.38" length="middle" rot="R90"/>
+<pin name="A16" x="116.84" y="-119.38" length="middle" rot="R90"/>
+<pin name="A17" x="121.92" y="-119.38" length="middle" rot="R90"/>
+<pin name="A18" x="127" y="-119.38" length="middle" rot="R90"/>
+<pin name="A19" x="132.08" y="-119.38" length="middle" rot="R90"/>
+<pin name="A20" x="137.16" y="-119.38" length="middle" rot="R90"/>
+<pin name="A21" x="142.24" y="-119.38" length="middle" rot="R90"/>
+<pin name="A22" x="147.32" y="-119.38" length="middle" rot="R90"/>
+<pin name="A23" x="152.4" y="-119.38" length="middle" rot="R90"/>
+<pin name="A24" x="157.48" y="-119.38" length="middle" rot="R90"/>
+<pin name="A25" x="162.56" y="-119.38" length="middle" rot="R90"/>
+<pin name="A26" x="167.64" y="-119.38" length="middle" rot="R90"/>
+<pin name="A27" x="172.72" y="-119.38" length="middle" rot="R90"/>
+<pin name="/SLOT_E_IRQ" x="233.68" y="-96.52" length="middle" rot="R180"/>
+<pin name="/SWIM_CS" x="233.68" y="-91.44" length="middle" rot="R180"/>
+<pin name="MI" x="233.68" y="-86.36" length="middle" rot="R180"/>
+<pin name="RD" x="233.68" y="-81.28" length="middle" rot="R180"/>
+<pin name="/CPU_RESET" x="233.68" y="-76.2" length="middle" rot="R180"/>
+<pin name="CPUCLK" x="233.68" y="-71.12" length="middle" rot="R180"/>
+<pin name="/RMC" x="233.68" y="-66.04" length="middle" rot="R180"/>
+<pin name="FC[0]" x="233.68" y="-60.96" length="middle" rot="R180"/>
+<pin name="FC[1]" x="233.68" y="-55.88" length="middle" rot="R180"/>
+<pin name="/BG" x="233.68" y="-50.8" length="middle" rot="R180"/>
+<pin name="/BR" x="233.68" y="-45.72" length="middle" rot="R180"/>
+<pin name="/DSACK0" x="233.68" y="-40.64" length="middle" rot="R180"/>
+<pin name="/DSACK1" x="233.68" y="-35.56" length="middle" rot="R180"/>
+<pin name="/CBREQ" x="233.68" y="-30.48" length="middle" rot="R180"/>
+<pin name="/CBACK" x="233.68" y="-25.4" length="middle" rot="R180"/>
+<pin name="SIZ[0]" x="233.68" y="-20.32" length="middle" rot="R180"/>
+<pin name="SIZ[1]" x="233.68" y="-15.24" length="middle" rot="R180"/>
+<pin name="IOCLK" x="233.68" y="-10.16" length="middle" rot="R180"/>
+<pin name="/IPL2" x="233.68" y="-5.08" length="middle" rot="R180"/>
+<pin name="/IPL1" x="233.68" y="0" length="middle" rot="R180"/>
+<pin name="/IPL0" x="233.68" y="5.08" length="middle" rot="R180"/>
+<pin name="/BGACK" x="233.68" y="10.16" length="middle" rot="R180"/>
+<pin name="/BERR" x="233.68" y="15.24" length="middle" rot="R180"/>
+<pin name="/HALT" x="233.68" y="20.32" length="middle" rot="R180"/>
+<pin name="/AS" x="233.68" y="25.4" length="middle" rot="R180"/>
+<pin name="/DS" x="233.68" y="30.48" length="middle" rot="R180"/>
+<pin name="/STERM" x="233.68" y="35.56" length="middle" rot="R180"/>
+<pin name="/CIOUT" x="233.68" y="40.64" length="middle" rot="R180"/>
+<pin name="A28" x="177.8" y="-119.38" length="middle" rot="R90"/>
+<pin name="A29" x="182.88" y="-119.38" length="middle" rot="R90"/>
+<pin name="A30" x="187.96" y="-119.38" length="middle" rot="R90"/>
+<pin name="A31" x="193.04" y="-119.38" length="middle" rot="R90"/>
+<wire x1="198.12" y1="-114.3" x2="198.12" y2="-96.52" width="0.254" layer="94"/>
+<wire x1="198.12" y1="-96.52" x2="198.12" y2="43.18" width="0.254" layer="94"/>
+<wire x1="198.12" y1="43.18" x2="198.12" y2="60.96" width="0.254" layer="94"/>
+<wire x1="198.12" y1="-114.3" x2="228.6" y2="-114.3" width="0.254" layer="94"/>
+<wire x1="228.6" y1="-114.3" x2="228.6" y2="60.96" width="0.254" layer="94"/>
+<wire x1="228.6" y1="60.96" x2="198.12" y2="60.96" width="0.254" layer="94"/>
+<wire x1="30.48" y1="-96.52" x2="198.12" y2="-96.52" width="0.254" layer="94"/>
+<text x="111.76" y="-101.6" size="5.08" layer="94" font="vector" ratio="15" align="center">ADDRESS</text>
+<pin name="D31" x="193.04" y="66.04" length="middle" rot="R270"/>
+<pin name="D30" x="187.96" y="66.04" length="middle" rot="R270"/>
+<pin name="D29" x="182.88" y="66.04" length="middle" rot="R270"/>
+<pin name="D28" x="177.8" y="66.04" length="middle" rot="R270"/>
+<pin name="D27" x="172.72" y="66.04" length="middle" rot="R270"/>
+<pin name="D26" x="167.64" y="66.04" length="middle" rot="R270"/>
+<pin name="D25" x="162.56" y="66.04" length="middle" rot="R270"/>
+<pin name="D24" x="157.48" y="66.04" length="middle" rot="R270"/>
+<pin name="D23" x="152.4" y="66.04" length="middle" rot="R270"/>
+<pin name="D22" x="147.32" y="66.04" length="middle" rot="R270"/>
+<pin name="D21" x="142.24" y="66.04" length="middle" rot="R270"/>
+<pin name="D20" x="137.16" y="66.04" length="middle" rot="R270"/>
+<pin name="D19" x="132.08" y="66.04" length="middle" rot="R270"/>
+<pin name="D18" x="127" y="66.04" length="middle" rot="R270"/>
+<pin name="D17" x="121.92" y="66.04" length="middle" rot="R270"/>
+<pin name="D16" x="116.84" y="66.04" length="middle" rot="R270"/>
+<pin name="D15" x="111.76" y="66.04" length="middle" rot="R270"/>
+<pin name="D14" x="106.68" y="66.04" length="middle" rot="R270"/>
+<pin name="D13" x="101.6" y="66.04" length="middle" rot="R270"/>
+<pin name="D12" x="96.52" y="66.04" length="middle" rot="R270"/>
+<pin name="D11" x="91.44" y="66.04" length="middle" rot="R270"/>
+<pin name="D10" x="86.36" y="66.04" length="middle" rot="R270"/>
+<pin name="D9" x="81.28" y="66.04" length="middle" rot="R270"/>
+<pin name="D8" x="76.2" y="66.04" length="middle" rot="R270"/>
+<pin name="D7" x="71.12" y="66.04" length="middle" rot="R270"/>
+<pin name="D6" x="66.04" y="66.04" length="middle" rot="R270"/>
+<pin name="D5" x="60.96" y="66.04" length="middle" rot="R270"/>
+<pin name="D4" x="55.88" y="66.04" length="middle" rot="R270"/>
+<pin name="D3" x="50.8" y="66.04" length="middle" rot="R270"/>
+<pin name="D2" x="45.72" y="66.04" length="middle" rot="R270"/>
+<pin name="D1" x="40.64" y="66.04" length="middle" rot="R270"/>
+<pin name="D0" x="35.56" y="66.04" length="middle" rot="R270"/>
+<wire x1="30.48" y1="43.18" x2="198.12" y2="43.18" width="0.254" layer="94"/>
+<text x="111.76" y="48.26" size="5.08" layer="94" font="vector" ratio="15" align="center">DATA</text>
+<text x="203.2" y="-25.4" size="5.08" layer="94" font="vector" ratio="15" rot="R90" align="center">CONTROL</text>
+<pin name="/IO_RESET" x="233.68" y="-101.6" length="middle" rot="R180"/>
+<text x="35.56" y="38.1" size="5.08" layer="94" font="vector" ratio="15" align="top-left">POWERBOOK DUO
+MAIN EXPANSION
+CONNECTOR</text>
+<text x="35.56" y="15.24" size="3.81" layer="94" font="vector" ratio="15" align="top-left">JX20-152-D1LT-H</text>
+</symbol>
 </symbols>
 <devicesets>
 <deviceset name="DUOSLOTADAPTER">
@@ -264,4 +428,10 @@
 </devicesets>
 </library>
 </drawing>
+<compatibility>
+<note version="6.3" minversion="6.2.2" severity="warning">
+Since Version 6.2.2 text objects can contain more than one line,
+which will not be processed correctly with this version.
+</note>
+</compatibility>
 </eagle>

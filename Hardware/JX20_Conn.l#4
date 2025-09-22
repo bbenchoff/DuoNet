@@ -228,8 +228,7 @@
 <pad name="2" x="0.97" y="5.82" drill="0.35" diameter="0.6096" shape="square"/>
 <pad name="GND1" x="-4.85" y="3.88" drill="2.6" diameter="3.81" rot="R90"/>
 <pad name="GND2" x="77.6" y="3.88" drill="2.6" diameter="3.81" rot="R90"/>
-<wire x1="-7.76" y1="10.67" x2="35.89" y2="10.67" width="0.127" layer="21"/>
-<wire x1="35.89" y1="10.67" x2="80.51" y2="10.67" width="0.127" layer="21"/>
+<wire x1="-7.76" y1="10.67" x2="80.51" y2="10.67" width="0.127" layer="21"/>
 <wire x1="80.51" y1="10.67" x2="80.51" y2="0.97" width="0.127" layer="21"/>
 <wire x1="80.51" y1="0.97" x2="73.72" y2="0.97" width="0.127" layer="21"/>
 <wire x1="-7.76" y1="10.67" x2="-7.76" y2="0.97" width="0.127" layer="21"/>
@@ -244,9 +243,8 @@
 <text x="-1.651" y="0" size="1.27" layer="22" font="vector" ratio="15" rot="MR0" align="center">77</text>
 <text x="74.422" y="5.842" size="1.27" layer="22" font="vector" ratio="15" rot="MR0" align="center">76</text>
 <text x="73.66" y="3.81" size="1.27" layer="22" font="vector" ratio="15" rot="MR0" align="center">75</text>
-<text x="75.819" y="1.016" size="1.27" layer="22" font="vector" ratio="15" rot="MR0" align="center">152</text>
-<wire x1="74.041" y1="1.651" x2="73.279" y2="1.905" width="0.127" layer="22"/>
-<text x="73.787" y="-0.889" size="1.27" layer="22" font="vector" ratio="15" rot="MR0" align="center">151</text>
+<text x="74.93" y="1.905" size="1.27" layer="22" font="vector" ratio="15" rot="MR0" align="center">152</text>
+<text x="73.787" y="0" size="1.27" layer="22" font="vector" ratio="15" rot="MR0" align="center">151</text>
 </package>
 </packages>
 <symbols>
